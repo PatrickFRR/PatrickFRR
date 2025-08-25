@@ -1,12 +1,15 @@
-Hello, I'm @PatrickFRR
+[Version in portuguese](https://github.com/Ribeiro20214543/Ribeiro20214543/blob/main/README.md)
+
+
+Hello, I'm @PatrickFRR 
 
 My academic background:
 
-* PhD student in Information Management at the Federal University of Paraná (UFPR)
-* Master's degree in Theory and Criticism from the State University of Campinas (UNICAMP)
-* Bachelor's degree in Information Management from the Federal University of Paraná (UFPR)
-* Specialist in Foreign Language Teaching Methodology from the University of Brasília (UnB)
-* Undergraduate degree in Language and Literature from the Catholic University of Santos (UniSantos)
+* **PhD student in Information Management*** at the Federal University of Paraná (UFPR)
+* **Master's degree in Theory and Criticism** from the State University of Campinas (UNICAMP)
+* **Bachelor's degree in Information Management** from the Federal University of Paraná (UFPR)
+* **Specialist in Foreign Language Teaching Methodology** from the University of Brasília (UnB)
+* **Undergraduate degree in Language and Literature** from the Catholic University of Santos (UniSantos)
   
 
 I participate in undergraduate and graduate research projects as a scholarship holder and volunteer researcher:
@@ -17,10 +20,10 @@ I participate in undergraduate and graduate research projects as a scholarship h
   - Large Language Models (LLMs)
 
 * Infojus – Information, Law, and Society   
-  - Methodologies for Information Management📃
+  - Methodologies for Information Management📃[Acesso](dgp.cnpq.br/dgp/espelhogrupo/8079711387911310)
   - Scientific Databases
     - Parajás – Legal Databases ⚖ 
-  - Scientific Information Management
+  - Scientific Information Management [Acesso](https://dgp.cnpq.br/dgp/espelhogrupo/6939154292115982)
 
 🛠 Tools and technologies that I like:  
 
@@ -42,4 +45,4 @@ I'm excited to contribute to interesting and challenging projects here on GitHub
 <!---
 PatrickFRR/PatrickFRR is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
---->
+---> 
