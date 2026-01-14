@@ -1,23 +1,42 @@
-Olá, eu sou @PatrickFRR
+[Version in portuguese](https://github.com/Ribeiro20214543/Ribeiro20214543/blob/main/README.md)
 
-Minha formação:
-* Graduação em Letras  pela Universidade Católica de Santos (UniSantos)
-* Bacharel em Gestão da Informação  pela Universidade Federal do Paraná (UFPR)
-* Especialização em Metodologia de Ensino de LE pela Universidade de Brasília (UnB)
-* Mestrado em Teoria e Crítica pela Universidade Estadual de Campinas (UNICAMP)
 
-Participo de projetos de Iniciação Científica e de pós-graduação como pesquisador bolsista e voluntario:
-- Metodologias para Gestão da Informação
-- Infojus - Informação, Direito e Sociedade
-- Bases de Dados de Direito
-- Gestão da Informação Científica 
+Hello, I'm @PatrickFRR 
 
-Nestes projetos aplico e  desenvolvo habilidades em SQL, Python, Estatística, Inteligência Artificial, Mineração de Dados, Banco de Dados, Angular, como também JavaScript, HTML, CSS, TypeScript, R entre outras tecnologias.
+My academic background:
+
+* **PhD student in Information Management*** at the Federal University of Paraná (UFPR)
+* **Master's degree in Theory and Criticism** from the State University of Campinas (UNICAMP)
+* **Bachelor's degree in Information Management** from the Federal University of Paraná (UFPR)
+* **Specialist in Foreign Language Teaching Methodology** from the University of Brasília (UnB)
+* **Undergraduate degree in Language and Literature** from the Catholic University of Santos (UniSantos)
+  
+
+I participate in undergraduate and graduate research projects as a scholarship holder and volunteer researcher:
+
+* HarmonIA - 🤖 
+  - Natural Language Processing (NLP)
+  - Generative Artificial Intelligence (GenAI)
+  - Large Language Models (LLMs)
+
+* Infojus – Information, Law, and Society   
+  - Methodologies for Information Management📃[Acesso](dgp.cnpq.br/dgp/espelhogrupo/8079711387911310)
+  - Scientific Databases
+    - Parajás – Legal Databases ⚖ 
+  - Scientific Information Management [Acesso](https://dgp.cnpq.br/dgp/espelhogrupo/6939154292115982)
+
+🛠 Tools and technologies that I like:  
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,python,r,tensorflow,sklearn,pytorch,sqlite,postgres,mongodb" />
+  </a>
+</p>
 
 📫: 
 - patrick_ribeiro@ymail.com / patrick.rribeiro@ufpr.br
 
-Estou animado para contribuir com projetos interessantes e desafiadores aqui no GitHub. Vamos construir algo incrível juntos! 🚀
+I'm excited to contribute to interesting and challenging projects here on GitHub. Let's build something amazing together! 🚀
 
 ![Patrick's GitHub stats](https://github-readme-stats.vercel.app/api?username=PatrickFRR&show_icons=true&theme=dracula)
 
@@ -26,4 +45,4 @@ Estou animado para contribuir com projetos interessantes e desafiadores aqui no 
 <!---
 PatrickFRR/PatrickFRR is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
---->
+---> 
